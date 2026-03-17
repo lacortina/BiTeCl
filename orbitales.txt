@@ -1,0 +1,4 @@
+# simbol  orbitales... s px py pz dxy dxz dyz dx2_y2 dr
+Bi s px py pz 
+Te s px py pz 
+Cl s px py pz 

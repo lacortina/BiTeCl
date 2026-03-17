@@ -1,0 +1,118 @@
+# sk_params filtered by generate_and_filter_sk_improved.py
+# d_min_global = 2.97821  (Delta sera igual a esta distancia)
+# Eventos mantenidos (tipo, i, j, species, Rcombo (si aplica), distancia):
+# inter  i=0  j=0  species=('Bi', 'Bi')  combo=(-1, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=0  j=0  species=('Bi', 'Bi')  combo=(-1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=0  j=0  species=('Bi', 'Bi')  combo=(0, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=0  j=0  species=('Bi', 'Bi')  combo=(0, 1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=0  j=0  species=('Bi', 'Bi')  combo=(1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=0  j=0  species=('Bi', 'Bi')  combo=(1, 1, 0)  |R|=4.30299  dist=4.30299
+# intra  i=0  j=2  species=('Bi', 'Te')  dist=3.04768
+# inter  i=0  j=2  species=('Bi', 'Te')  combo=(0, -1, 0)  |R|=4.30299  dist=3.04768
+# inter  i=0  j=2  species=('Bi', 'Te')  combo=(1, 0, 0)  |R|=4.30299  dist=3.04768
+# intra  i=0  j=4  species=('Bi', 'Cl')  dist=2.97821
+# inter  i=0  j=4  species=('Bi', 'Cl')  combo=(1, 0, 0)  |R|=4.30299  dist=2.97821
+# inter  i=0  j=4  species=('Bi', 'Cl')  combo=(1, 1, 0)  |R|=4.30299  dist=2.97821
+# inter  i=1  j=1  species=('Bi', 'Bi')  combo=(-1, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=1  j=1  species=('Bi', 'Bi')  combo=(-1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=1  j=1  species=('Bi', 'Bi')  combo=(0, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=1  j=1  species=('Bi', 'Bi')  combo=(0, 1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=1  j=1  species=('Bi', 'Bi')  combo=(1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=1  j=1  species=('Bi', 'Bi')  combo=(1, 1, 0)  |R|=4.30299  dist=4.30299
+# intra  i=1  j=3  species=('Bi', 'Te')  dist=3.04768
+# inter  i=1  j=3  species=('Bi', 'Te')  combo=(-1, 0, 0)  |R|=4.30299  dist=3.04768
+# inter  i=1  j=3  species=('Bi', 'Te')  combo=(0, 1, 0)  |R|=4.30299  dist=3.04768
+# intra  i=1  j=5  species=('Bi', 'Cl')  dist=2.97821
+# inter  i=1  j=5  species=('Bi', 'Cl')  combo=(0, 1, 0)  |R|=4.30299  dist=2.97821
+# inter  i=1  j=5  species=('Bi', 'Cl')  combo=(1, 1, 0)  |R|=4.30299  dist=2.97821
+# intra  i=2  j=0  species=('Bi', 'Te')  dist=3.04768
+# inter  i=2  j=0  species=('Bi', 'Te')  combo=(-1, 0, 0)  |R|=4.30299  dist=3.04768
+# inter  i=2  j=0  species=('Bi', 'Te')  combo=(0, 1, 0)  |R|=4.30299  dist=3.04768
+# inter  i=2  j=2  species=('Te', 'Te')  combo=(-1, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=2  j=2  species=('Te', 'Te')  combo=(-1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=2  j=2  species=('Te', 'Te')  combo=(0, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=2  j=2  species=('Te', 'Te')  combo=(0, 1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=2  j=2  species=('Te', 'Te')  combo=(1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=2  j=2  species=('Te', 'Te')  combo=(1, 1, 0)  |R|=4.30299  dist=4.30299
+# intra  i=2  j=4  species=('Cl', 'Te')  dist=4.21727
+# inter  i=2  j=4  species=('Cl', 'Te')  combo=(0, 1, 0)  |R|=4.30299  dist=4.21727
+# inter  i=2  j=4  species=('Cl', 'Te')  combo=(1, 1, 0)  |R|=4.30299  dist=4.21727
+# intra  i=3  j=1  species=('Bi', 'Te')  dist=3.04768
+# inter  i=3  j=1  species=('Bi', 'Te')  combo=(0, -1, 0)  |R|=4.30299  dist=3.04768
+# inter  i=3  j=1  species=('Bi', 'Te')  combo=(1, 0, 0)  |R|=4.30299  dist=3.04768
+# inter  i=3  j=3  species=('Te', 'Te')  combo=(-1, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=3  j=3  species=('Te', 'Te')  combo=(-1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=3  j=3  species=('Te', 'Te')  combo=(0, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=3  j=3  species=('Te', 'Te')  combo=(0, 1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=3  j=3  species=('Te', 'Te')  combo=(1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=3  j=3  species=('Te', 'Te')  combo=(1, 1, 0)  |R|=4.30299  dist=4.30299
+# intra  i=3  j=5  species=('Cl', 'Te')  dist=4.21727
+# inter  i=3  j=5  species=('Cl', 'Te')  combo=(1, 0, 0)  |R|=4.30299  dist=4.21727
+# inter  i=3  j=5  species=('Cl', 'Te')  combo=(1, 1, 0)  |R|=4.30299  dist=4.21727
+# intra  i=4  j=0  species=('Bi', 'Cl')  dist=2.97821
+# inter  i=4  j=0  species=('Bi', 'Cl')  combo=(-1, -1, 0)  |R|=4.30299  dist=2.97821
+# inter  i=4  j=0  species=('Bi', 'Cl')  combo=(-1, 0, 0)  |R|=4.30299  dist=2.97821
+# intra  i=4  j=2  species=('Cl', 'Te')  dist=4.21727
+# inter  i=4  j=2  species=('Cl', 'Te')  combo=(-1, -1, 0)  |R|=4.30299  dist=4.21727
+# inter  i=4  j=2  species=('Cl', 'Te')  combo=(0, -1, 0)  |R|=4.30299  dist=4.21727
+# inter  i=4  j=4  species=('Cl', 'Cl')  combo=(-1, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=4  j=4  species=('Cl', 'Cl')  combo=(-1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=4  j=4  species=('Cl', 'Cl')  combo=(0, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=4  j=4  species=('Cl', 'Cl')  combo=(0, 1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=4  j=4  species=('Cl', 'Cl')  combo=(1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=4  j=4  species=('Cl', 'Cl')  combo=(1, 1, 0)  |R|=4.30299  dist=4.30299
+# intra  i=5  j=1  species=('Bi', 'Cl')  dist=2.97821
+# inter  i=5  j=1  species=('Bi', 'Cl')  combo=(-1, -1, 0)  |R|=4.30299  dist=2.97821
+# inter  i=5  j=1  species=('Bi', 'Cl')  combo=(0, -1, 0)  |R|=4.30299  dist=2.97821
+# intra  i=5  j=3  species=('Cl', 'Te')  dist=4.21727
+# inter  i=5  j=3  species=('Cl', 'Te')  combo=(-1, -1, 0)  |R|=4.30299  dist=4.21727
+# inter  i=5  j=3  species=('Cl', 'Te')  combo=(-1, 0, 0)  |R|=4.30299  dist=4.21727
+# inter  i=5  j=5  species=('Cl', 'Cl')  combo=(-1, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=5  j=5  species=('Cl', 'Cl')  combo=(-1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=5  j=5  species=('Cl', 'Cl')  combo=(0, -1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=5  j=5  species=('Cl', 'Cl')  combo=(0, 1, 0)  |R|=4.30299  dist=4.30299
+# inter  i=5  j=5  species=('Cl', 'Cl')  combo=(1, 0, 0)  |R|=4.30299  dist=4.30299
+# inter  i=5  j=5  species=('Cl', 'Cl')  combo=(1, 1, 0)  |R|=4.30299  dist=4.30299
+
+Delta 2.9782128949797233
+E_px_Bi 0.441
+E_px_Cl -1.876
+E_px_Te -1.876
+E_py_Bi 0.274
+E_py_Cl -2.543
+E_py_Te -2.272
+E_pz_Bi -0.344
+E_pz_Cl -1.231
+E_pz_Te -2.329
+E_s_Bi -9.086
+E_s_Cl -14.340
+E_s_Te -9.353
+Vpp_pi_Bi_Bi -0.292
+Vpp_pi_Bi_Cl 0.115
+Vpp_pi_Bi_Te -0.508
+Vpp_pi_Cl_Cl 0.005
+Vpp_pi_Cl_Te 0.0
+Vpp_pi_Te_Te 0.055
+Vpp_sigma_Bi_Bi 0.472
+Vpp_sigma_Bi_Cl -1.860
+Vpp_sigma_Bi_Te 1.661
+Vpp_sigma_Cl_Cl 0.044
+Vpp_sigma_Cl_Te 0.0
+Vpp_sigma_Te_Te 0.472
+Vsp_Bi_Bi 0.161
+Vsp_Bi_Cl -0.243
+Vsp_Bi_Te 1.768
+Vsp_Cl_Bi -0.243
+Vsp_Cl_Cl -0.193
+Vsp_Cl_Te 0.0
+Vsp_Te_Bi 1.768
+Vsp_Te_Cl 0.0
+Vsp_Te_Te -0.306
+Vss_Bi_Bi -0.020
+Vss_Bi_Cl -0.387
+Vss_Bi_Te -0.734
+Vss_Cl_Cl 0.0
+Vss_Cl_Te 0.0
+Vss_Te_Te 0.009
+m 1.0
+tol 1

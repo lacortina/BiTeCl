@@ -1,0 +1,65 @@
+# sk_params filtered by generate_and_filter_sk_improved.py
+# d_min_global = 2.41693  (Delta sera igual a esta distancia)
+# Eventos mantenidos (tipo, i, j, species, Rcombo (si aplica), distancia):
+# inter  i=0  j=0  species=('Mo', 'Mo')  combo=(-1, -1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=0  j=0  species=('Mo', 'Mo')  combo=(-1, 0, 0)  |R|=3.19032  dist=3.19032
+# inter  i=0  j=0  species=('Mo', 'Mo')  combo=(0, -1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=0  j=0  species=('Mo', 'Mo')  combo=(0, 1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=0  j=0  species=('Mo', 'Mo')  combo=(1, 0, 0)  |R|=3.19032  dist=3.19032
+# inter  i=0  j=0  species=('Mo', 'Mo')  combo=(1, 1, 0)  |R|=3.19032  dist=3.19032
+# intra  i=0  j=1  species=('Mo', 'S0')  dist=2.41693
+# inter  i=0  j=1  species=('Mo', 'S0')  combo=(-1, 0, 0)  |R|=3.19032  dist=2.41693
+# inter  i=0  j=1  species=('Mo', 'S0')  combo=(0, 1, 0)  |R|=3.19032  dist=2.41693
+# intra  i=0  j=2  species=('Mo', 'S1')  dist=2.41693
+# inter  i=0  j=2  species=('Mo', 'S1')  combo=(-1, 0, 0)  |R|=3.19032  dist=2.41693
+# inter  i=0  j=2  species=('Mo', 'S1')  combo=(0, 1, 0)  |R|=3.19032  dist=2.41693
+# intra  i=1  j=0  species=('Mo', 'S0')  dist=2.41693
+# inter  i=1  j=0  species=('Mo', 'S0')  combo=(0, -1, 0)  |R|=3.19032  dist=2.41693
+# inter  i=1  j=0  species=('Mo', 'S0')  combo=(1, 0, 0)  |R|=3.19032  dist=2.41693
+# inter  i=1  j=1  species=('S0', 'S0')  combo=(-1, -1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=1  j=1  species=('S0', 'S0')  combo=(-1, 0, 0)  |R|=3.19032  dist=3.19032
+# inter  i=1  j=1  species=('S0', 'S0')  combo=(0, -1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=1  j=1  species=('S0', 'S0')  combo=(0, 1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=1  j=1  species=('S0', 'S0')  combo=(1, 0, 0)  |R|=3.19032  dist=3.19032
+# inter  i=1  j=1  species=('S0', 'S0')  combo=(1, 1, 0)  |R|=3.19032  dist=3.19032
+# intra  i=1  j=2  species=('S0', 'S1')  dist=3.12977
+# intra  i=2  j=0  species=('Mo', 'S1')  dist=2.41693
+# inter  i=2  j=0  species=('Mo', 'S1')  combo=(0, -1, 0)  |R|=3.19032  dist=2.41693
+# inter  i=2  j=0  species=('Mo', 'S1')  combo=(1, 0, 0)  |R|=3.19032  dist=2.41693
+# intra  i=2  j=1  species=('S0', 'S1')  dist=3.12977
+# inter  i=2  j=2  species=('S1', 'S1')  combo=(-1, -1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=2  j=2  species=('S1', 'S1')  combo=(-1, 0, 0)  |R|=3.19032  dist=3.19032
+# inter  i=2  j=2  species=('S1', 'S1')  combo=(0, -1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=2  j=2  species=('S1', 'S1')  combo=(0, 1, 0)  |R|=3.19032  dist=3.19032
+# inter  i=2  j=2  species=('S1', 'S1')  combo=(1, 0, 0)  |R|=3.19032  dist=3.19032
+# inter  i=2  j=2  species=('S1', 'S1')  combo=(1, 1, 0)  |R|=3.19032  dist=3.19032
+
+Vpp_pi_Bi_Bi 0.052
+Vpp_pi_Bi_Cl 0.069
+Vpp_pi_Bi_Te -0.071
+Vpp_pi_Cl_Cl 0.112
+Vpp_pi_Cl_Te 0.073
+Vpp_pi_Te_Te 0.013
+Vpp_sigma_Bi_Bi -0.066
+Vpp_sigma_Bi_Cl 0.355
+Vpp_sigma_Bi_Te -0.063
+Vpp_sigma_Cl_Cl 0.074
+Vpp_sigma_Cl_Te -0.298
+Vpp_sigma_Te_Te -0.101
+Vsp_Bi_Bi -0.036
+Vsp_Bi_Cl 0.098
+Vsp_Bi_Te -0.123
+Vsp_Cl_Bi -0.098
+Vsp_Cl_Cl 0.001
+Vsp_Cl_Te -0.057
+Vsp_Te_Bi -0.123
+Vsp_Te_Cl -0.057
+Vsp_Te_Te -0.018
+Vss_Bi_Bi 0.060
+Vss_Bi_Cl 0.067
+Vss_Bi_Te 0.1
+Vss_Cl_Cl 0.029
+Vss_Cl_Te 0.337
+Vss_Te_Te 0.075
+m 1.0
+tol 1
